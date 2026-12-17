@@ -40,3 +40,6 @@ repomix-output.xml
 
 # macOS
 .DS_Store
+
+# Local AI-assistant settings
+.claude/
