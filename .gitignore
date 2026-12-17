@@ -37,3 +37,6 @@ video_output/
 
 # Generated tool output
 repomix-output.xml
+
+# macOS
+.DS_Store

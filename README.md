@@ -1,6 +1,11 @@
 # AI-Based Data Fusion
 
-A ROS 2 Humble workspace for real-time multi-sensor perception: this project fuses camera, LiDAR, and radar data to produce tracked, classified 3-D objects, forming the perception backbone of an autonomous or assisted-driving system. The pipeline algorithm is still being finalised; this repository provides a clean, buildable foundation that the team can extend incrementally.
+Real-time camera–LiDAR fusion for 3D object detection and tracking, built as a ROS 2 Humble pipeline. YOLO11 segmentation scores are painted onto LiDAR points (PointPainting), objects are extracted per camera frustum and clustered with DBSCAN, and an AB3DMOT Kalman tracker follows them over time.
+
+**M.Eng. team project (4 people), Technische Hochschule Ingolstadt — completed and defended in 2026.**
+My part: PointPainting, sensor synchronisation, visualisation and infrastructure.
+
+**Result on the recorded campus dataset:** 0 ID switches over a 16-second run, with the main pedestrian track held for 87 frames. Full numbers are under [Validation Results](#-validation-results), and an offline [KITTI evaluation](#-kitti-benchmark-evaluation) is included.
 
 ---
 
